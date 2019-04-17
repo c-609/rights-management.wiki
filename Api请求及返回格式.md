@@ -1,24 +1,26 @@
 登录 post
 http://localhost:8088/login
-    `"msg": "success",`
-    `"code": 0,`
-    `"data": {`
-        `"id": 3,`
-        `"username": "admin1",`
-        `"roles": [`
-            `{`
-                `"id": 1,`
-                `"name": "ROLE_admin",`
-                `"nameZh": "管理员"`
-            `},`
-            `{`
-                `"id": 5,`
-                `"name": "ROLE_superuser",`
-                `"nameZh": "高级用户"`
-            `}`
-        `],`
-        `"menus": null`
-    `}`
+
+
+    "msg": "success",
+    "code": 0,
+    "data": {
+        "id": 3,
+        "username": "admin1",
+        "roles": [
+            {
+                "id": 1,
+                "name": "ROLE_admin",
+                "nameZh": "管理员"
+            },
+            {
+                "id": 5,
+                "name": "ROLE_superuser",
+                "nameZh": "高级用户"
+            }
+        ],
+        "menus": null
+    }
 
 ### ConfigController
 http://localhost:8060/config/sysmenu
