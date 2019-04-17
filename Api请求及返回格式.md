@@ -23,7 +23,7 @@ http://localhost:8088/login
     }
 
 ### ConfigController
-http://localhost:8060/config/sysmenu
+获取当前登录用户信息 http://localhost:8060/config/sysmenu
 
     "msg": "success",
     "code": 0,
