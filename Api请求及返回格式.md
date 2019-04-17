@@ -156,4 +156,13 @@ http://localhost:8088/upms/user/
     "code": 0,
     "data": 1
 
+更新用户 http://localhost:8088/upms/user/update 
+
+请求方式post
+
+传送json数据（模拟） { "id":59, "username":"www"}
+
+    "msg": "success",
+    "code": 0,
+    "data": 1
 
