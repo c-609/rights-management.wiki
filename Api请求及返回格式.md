@@ -298,3 +298,14 @@ http://localhost:8088/upms/menu/add 增加菜单
     "msg": "success",
     "code": 0,
     "data": 1
+
+http://localhost:8088/upms/menu/delete 删除用户 
+
+请求方式 post
+
+参数 mid:235
+
+    "msg": "success",
+    "code": 0,
+    "data": 1
+
