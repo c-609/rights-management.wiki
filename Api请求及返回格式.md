@@ -174,7 +174,7 @@ http://localhost:8088/upms/user/
 
  http://localhost:8088/upms/role/
 
-{
+
     "msg": "success",
     "code": 0,
     "data": [
@@ -194,7 +194,7 @@ http://localhost:8088/upms/user/
             "nameZh": "普通用户"
         }
     ]
-}
+
 
 增加角色
 
