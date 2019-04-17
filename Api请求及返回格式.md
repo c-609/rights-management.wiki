@@ -309,3 +309,12 @@ http://localhost:8088/upms/menu/delete 删除用户
     "code": 0,
     "data": 1
 
+http://localhost:8088/upms/menu/update 更新菜单
+
+请求方式
+
+参数 id必须 其他自选
+
+    "msg": "success",
+    "code": 0,
+    "data": 1
