@@ -288,4 +288,13 @@ http://localhost:8088/upms/menu/
         }
     ]
 
+http://localhost:8088/upms/menu/add 增加菜单
 
+请求方式 post
+
+参数包括 {url},#{path},#{component},#{name},#{iconCls},1,#{parantId}
+模拟数据  { "url":59, "path":"www","parentId":4}
+
+    "msg": "success",
+    "code": 0,
+    "data": 1
