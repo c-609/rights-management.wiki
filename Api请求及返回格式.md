@@ -219,7 +219,10 @@ http://localhost:8088/upms/role/delete
 修改角色
 
 http://localhost:8088/upms/role/update
-数据 rid:8  mids: 15,14
+
+数据 
+
+rid:8  mids: 15,14
 
     "msg": "success",
     "code": 0,
