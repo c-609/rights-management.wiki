@@ -205,3 +205,13 @@ http://localhost:8088/upms/role/add?role=test&roleZh=测试
     "msg": "success",
     "code": 0,
     "data": 1
+
+删除角色
+
+请求方式 post
+
+http://localhost:8088/upms/role/delete
+
+    "msg": "success",
+    "code": 0,
+    "data": 1
