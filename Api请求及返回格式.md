@@ -24,6 +24,7 @@ http://localhost:8088/login
 
 ### ConfigController
 http://localhost:8060/config/sysmenu
+
     "msg": "success",
     "code": 0,
     "data": [
