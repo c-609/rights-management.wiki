@@ -227,3 +227,63 @@ rid:8  mids: 15,14
     "msg": "success",
     "code": 0,
     "data": 2
+
+
+### UpmsMenuController 菜单管理
+
+http://localhost:8088/upms/menu/ 
+
+请求方式 get
+
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 3,
+            "path": "/home",
+            "component": null,
+            "name": "权限管理",
+            "iconCls": null,
+            "children": [
+                {
+                    "id": 4,
+                    "path": null,
+                    "component": null,
+                    "name": "用户管理",
+                    "iconCls": null,
+                    "children": [
+                        {
+                            "id": 5,
+                            "path": null,
+                            "component": null,
+                            "name": "添加用户",
+                            "iconCls": null,
+                            "children": null,
+                            "meta": null
+                        },
+                        {
+                            "id": 6,
+                            "path": null,
+                            "component": null,
+                            "name": "修改用户",
+                            "iconCls": null,
+                            "children": null,
+                            "meta": null
+                        },
+                        {
+                            "id": 7,
+                            "path": null,
+                            "component": null,
+                            "name": "删除用户",
+                            "iconCls": null,
+                            "children": null,
+                            "meta": null
+                        }
+                    ],
+                    "meta": null
+                },
+            ],
+            "meta": null
+        }
+    ]
