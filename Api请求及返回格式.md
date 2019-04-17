@@ -144,12 +144,16 @@ http://localhost:8088/upms/user/
     ]
 
 
-增加用户
-
- http://localhost:8088/upms/user/add?username=wodet&password=123&rids=5,6
+增加用户 http://localhost:8088/upms/user/add?username=wodet&password=123&rids=5,6
 
     "msg": "success",
     "code": 0,
     "data": 2
+
+删除用户 http://localhost:8088/upms/user/delete?uid=31
+
+    "msg": "success",
+    "code": 0,
+    "data": 1
 
 
