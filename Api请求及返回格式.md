@@ -288,6 +288,18 @@ http://localhost:8088/upms/menu/
         }
     ]
 
+http://localhost:8088/upms/menu/getMenusByRid 根据角色id查询菜单
+
+必备参数 rid（角色id）
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        10,
+        11
+    ]
+
+
 http://localhost:8088/upms/menu/add 增加菜单
 
 请求方式 post
