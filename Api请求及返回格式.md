@@ -50,24 +50,6 @@ http://localhost:8060/config/sysmenu
                             "iconCls": null,
                             "children": null,
                             "meta": null
-                        },
-                        {
-                            "id": 6,
-                            "path": null,
-                            "component": null,
-                            "name": "修改用户",
-                            "iconCls": null,
-                            "children": null,
-                            "meta": null
-                        },
-                        {
-                            "id": 7,
-                            "path": null,
-                            "component": null,
-                            "name": "删除用户",
-                            "iconCls": null,
-                            "children": null,
-                            "meta": null
                         }
                     ],
                     "meta": null
@@ -87,33 +69,6 @@ http://localhost:8060/config/sysmenu
                             "iconCls": null,
                             "children": null,
                             "meta": null
-                        },
-                        {
-                            "id": 10,
-                            "path": null,
-                            "component": null,
-                            "name": "更新角色",
-                            "iconCls": null,
-                            "children": null,
-                            "meta": null
-                        },
-                        {
-                            "id": 11,
-                            "path": null,
-                            "component": null,
-                            "name": "删除角色",
-                            "iconCls": null,
-                            "children": null,
-                            "meta": null
-                        },
-                        {
-                            "id": 16,
-                            "path": null,
-                            "component": null,
-                            "name": "角色授权",
-                            "iconCls": null,
-                            "children": null,
-                            "meta": null
                         }
                     ],
                     "meta": null
@@ -130,15 +85,6 @@ http://localhost:8060/config/sysmenu
                             "path": null,
                             "component": null,
                             "name": "添加菜单",
-                            "iconCls": null,
-                            "children": null,
-                            "meta": null
-                        },
-                        {
-                            "id": 14,
-                            "path": null,
-                            "component": null,
-                            "name": "更新菜单",
                             "iconCls": null,
                             "children": null,
                             "meta": null
