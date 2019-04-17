@@ -121,5 +121,33 @@ http://localhost:8060/config/user
         "menus": null
     }
 
+### UpmsUserController 用户管理
+
+获取所有用户
+http://localhost:8088/upms/user/
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 4,
+            "username": "admin2",
+            "roles": [
+                {
+                    "id": 1,
+                    "name": "ROLE_admin",
+                    "nameZh": "管理员"
+                }
+            ],
+            "menus": null
+        }
+    ]
+
+
+http://localhost:8088/upms/user/add?username=wodet&password=123&rids=5,6
+
+    "msg": "success",
+    "code": 0,
+    "data": 2
 
 
