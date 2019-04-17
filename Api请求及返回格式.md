@@ -166,3 +166,42 @@ http://localhost:8088/upms/user/
     "code": 0,
     "data": 1
 
+
+### UpmsRoleController 角色管理
+获取所有角色 
+
+请求方式 get
+
+ http://localhost:8088/upms/role/
+
+{
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 1,
+            "name": "ROLE_admin",
+            "nameZh": "管理员"
+        },
+        {
+            "id": 5,
+            "name": "ROLE_superuser",
+            "nameZh": "高级用户"
+        },
+        {
+            "id": 6,
+            "name": "ROLE_user",
+            "nameZh": "普通用户"
+        }
+    ]
+}
+
+增加角色
+
+请求方式 post
+
+http://localhost:8088/upms/role/add?role=test&roleZh=测试
+
+    "msg": "success",
+    "code": 0,
+    "data": 1
