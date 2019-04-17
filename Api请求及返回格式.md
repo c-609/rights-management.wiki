@@ -1,7 +1,6 @@
 http://localhost:8060/config/user
 
 
-{
 
     "msg": "success",
     "code": 0,
@@ -17,4 +16,3 @@ http://localhost:8060/config/user
         ],
         "menus": null
     }
-}
