@@ -228,6 +228,17 @@ rid:8  mids: 15,14
     "code": 0,
     "data": 2
 
+http://localhost:8088/upms/role/auth?rid=8&mids=10,11 角色授权
+
+请求方式 post
+
+测试数据 rid:8 mids:10,11
+
+    "msg": "success",
+    "code": 0,
+    "data": 2
+
+
 
 ### UpmsMenuController 菜单管理
 
