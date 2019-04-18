@@ -220,13 +220,13 @@ http://localhost:8088/upms/role/delete
 
 http://localhost:8088/upms/role/update
 
-数据 
+附带数据（强制）
 
-rid:8  mids: 15,14
+id:8  name:ROLE_name nameZh:测试一下下
 
     "msg": "success",
     "code": 0,
-    "data": 2
+    "data": 1
 
 http://localhost:8088/upms/role/auth?rid=8&mids=10,11 角色授权
 
