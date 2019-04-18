@@ -228,7 +228,10 @@ id:8  name:ROLE_name nameZh:测试一下下
     "code": 0,
     "data": 1
 
-http://localhost:8088/upms/role/auth?rid=8&mids=10,11 角色授权
+
+角色授权
+
+http://localhost:8088/upms/role/auth?rid=8&mids=10,11 
 
 请求方式 post
 
