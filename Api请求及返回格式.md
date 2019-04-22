@@ -245,7 +245,9 @@ http://localhost:8088/upms/role/auth?rid=8&mids=10,11
 
 ### UpmsMenuController 菜单管理
 
-http://localhost:8088/upms/menu/ 
+http://localhost:8088/upms/menu/ # 废弃 使用一下url
+
+http://localhost:8088/upms/menu
 
 请求方式 get
 
@@ -301,6 +303,12 @@ http://localhost:8088/upms/menu/
             "meta": null
         }
     ]
+
+http://localhost:8088/upms/menu/tree 返回树形菜单集合
+
+http://localhost:8088/upms/menu/all 废弃
+
+请求方式 get
 
 http://localhost:8088/upms/menu/getMenusByRid 根据角色id查询菜单
 
