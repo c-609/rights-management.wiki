@@ -401,3 +401,47 @@ http://localhost:8088/upms/dept/tree
             ],
             "name": "部门一"
         }
+
+增加部门
+
+请求方式 post
+
+http://localhost:8088/upms/dept/dept_add
+
+使用json传值（如下，请传入name,和parentId）
+{ "name":"快乐部门" ,"parentId":4}
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 2,
+            "parentId": -1,
+            "children": [
+                {
+                    "id": 5,
+                    "parentId": 2,
+                    "children": [],
+                    "name": "一  1"
+                },
+                {
+                    "id": 6,
+                    "parentId": 2,
+                    "children": [],
+                    "name": "一  2"
+                }
+            ],
+            "name": "部门一"
+        }
+
+删除部门
+
+请求方式 post
+
+http://localhost:8088/upms/dept/dept_delete?id={id}
+
+{
+    "msg": "success",
+    "code": 0,
+    "data": 1
+}
