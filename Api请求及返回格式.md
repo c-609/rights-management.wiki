@@ -352,3 +352,25 @@ http://localhost:8088/upms/menu/update 更新菜单
     "msg": "success",
     "code": 0,
     "data": 1
+
+
+### UpmsDeptController 部门管理
+获取所有角色 
+
+请求方式 get
+
+http://localhost:8088/upms/dept/{id}
+
+    
+    "msg": "success",
+    "code": 0,
+    "data": {
+        "id": 1,
+        "name": "所有",
+        "createTime": "2019-05-07 15-27-45",
+        "updateTime": null,
+        "parentId": 0,
+        "status": "0"
+    }
+
+
