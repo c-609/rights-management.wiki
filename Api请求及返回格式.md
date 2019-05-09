@@ -355,7 +355,7 @@ http://localhost:8088/upms/menu/update 更新菜单
 
 
 ### UpmsDeptController 部门管理
-获取所有角色 
+根据部门id获取部门信息 
 
 请求方式 get
 
@@ -373,4 +373,31 @@ http://localhost:8088/upms/dept/{id}
         "status": "0"
     }
 
+返回树形菜单集合
 
+请求方式 get
+
+http://localhost:8088/upms/dept/tree
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 2,
+            "parentId": -1,
+            "children": [
+                {
+                    "id": 5,
+                    "parentId": 2,
+                    "children": [],
+                    "name": "一  1"
+                },
+                {
+                    "id": 6,
+                    "parentId": 2,
+                    "children": [],
+                    "name": "一  2"
+                }
+            ],
+            "name": "部门一"
+        }
