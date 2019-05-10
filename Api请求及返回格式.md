@@ -440,8 +440,26 @@ http://localhost:8088/upms/dept/dept_add
 
 http://localhost:8088/upms/dept/dept_delete?id={id}
 
-{
+
     "msg": "success",
     "code": 0,
     "data": 1
-}
+
+
+编辑部门
+
+请求方式 post
+
+http://localhost:8088/upms/dept/dept_update
+请求参数格式 json 固定参数 id, name
+
+"id": 100,
+"name":"快乐部门",
+"parentId":4 
+
+
+    "msg": "success",
+    "code": 0,
+    "data": 1
+
+
