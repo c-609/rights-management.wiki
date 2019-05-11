@@ -143,6 +143,37 @@ http://localhost:8088/upms/user/
         }
     ]
 
+根据部门id获取用户列表 http://localhost:8088/upms/user/getListByDeptId
+
+请求方式get
+
+传送普通数据（模拟） { "deptId":1}
+
+"msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 59,
+            "username": "www",
+            "roles": [
+                {
+                    "id": 1,
+                    "name": "ROLE_admin",
+                    "nameZh": "管理员"
+                }
+            ],
+            "menus": null,
+            "depts": [
+                {
+                    "id": 1,
+                    "name": "所有",
+                    "createTime": null,
+                    "updateTime": null,
+                    "parentId": null,
+                    "status": null
+                }
+            ],
+
 
 增加用户 http://localhost:8088/upms/user/add?username=wodet&password=123&rids=5,6
 
