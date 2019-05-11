@@ -293,6 +293,19 @@ http://localhost:8088/upms/role/auth?rid=8&mids=10,11
     "data": 2
 
 
+为角色的部门授权
+
+http://localhost:8088/upms/role/deptAuthForRole
+
+请求方式 post
+
+参数 int rid, int[] deptIds
+
+    "msg": "success",
+    "code": 0,
+    "data": 2
+
+
 
 ### UpmsMenuController 菜单管理
 
