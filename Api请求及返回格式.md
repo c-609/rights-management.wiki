@@ -121,6 +121,28 @@ http://localhost:8060/config/user
         "menus": null
     }
 
+
+根据部门id获取角色列表
+
+http://localhost:8060/config/getDeptIdByRoles
+
+请求方式 get
+
+参数：普通参数  deptId
+
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 1,
+            "name": "ROLE_admin",
+            "nameZh": "管理员"
+        }
+    ]
+
+
+
 ### UpmsUserController 用户管理
 
 获取所有用户
