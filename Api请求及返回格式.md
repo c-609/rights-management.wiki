@@ -147,9 +147,9 @@ http://localhost:8088/upms/user/
 
 请求方式get
 
-传送普通数据（模拟） { "deptId":1}
+传送普通数据（模拟）  "deptId":1
 
-"msg": "success",
+    "msg": "success",
     "code": 0,
     "data": [
         {
@@ -171,9 +171,7 @@ http://localhost:8088/upms/user/
                     "updateTime": null,
                     "parentId": null,
                     "status": null
-                }
-            ],
-
+            
 
 增加用户 http://localhost:8088/upms/user/add?username=wodet&password=123&rids=5,6
 
