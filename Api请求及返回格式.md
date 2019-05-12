@@ -141,7 +141,17 @@ http://localhost:8088/upms/user/
                     "nameZh": "管理员"
                 }
             ],
-            "menus": null
+            "menus": null,
+            "depts": [
+                {
+                    "id": 1,
+                    "name": "所有",
+                    "createTime": null,
+                    "updateTime": null,
+                    "parentId": null,
+                    "status": null
+                }
+            ],
         }
     ]
 
