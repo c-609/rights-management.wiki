@@ -53,52 +53,11 @@ http://localhost:8088/login
                         }
                     ],
                     "meta": null
-                },
-                {
-                    "id": 8,
-                    "path": "/upms/role",
-                    "component": null,
-                    "name": "角色管理",
-                    "iconCls": null,
-                    "children": [
-                        {
-                            "id": 9,
-                            "path": null,
-                            "component": null,
-                            "name": "添加角色",
-                            "iconCls": null,
-                            "children": null,
-                            "meta": null
-                        }
-                    ],
-                    "meta": null
-                },
-                {
-                    "id": 12,
-                    "path": "/upms/menu",
-                    "component": null,
-                    "name": "菜单管理",
-                    "iconCls": null,
-                    "children": [
-                        {
-                            "id": 13,
-                            "path": null,
-                            "component": null,
-                            "name": "添加菜单",
-                            "iconCls": null,
-                            "children": null,
-                            "meta": null
-                        }
-                    ],
-                    "meta": null
                 }
-            ],
-            "meta": null
-        }
-    ]
 
 
 获取当前登录用户的具体信息
+
 http://localhost:8060/config/user
 
     "msg": "success",
@@ -138,6 +97,27 @@ http://localhost:8060/config/getDeptIdByRoles
             "id": 1,
             "name": "ROLE_admin",
             "nameZh": "管理员"
+        }
+    ]
+
+根据角色id获取部门列表
+
+http://localhost:8060/config/findDeptsByRoleid
+
+请求方式 get
+
+参数：普通参数  roleId
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 1,
+            "name": "所有",
+            "createTime": "2019-05-07 15-27-45",
+            "updateTime": "2019-05-07 15-27-45",
+            "parentId": 0,
+            "status": "0"
         }
     ]
 
