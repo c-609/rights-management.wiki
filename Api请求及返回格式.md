@@ -134,6 +134,7 @@ http://localhost:8088/upms/user/
         {
             "id": 4,
             "username": "admin2",
+            "status": "0",
             "roles": [
                 {
                     "id": 1,
