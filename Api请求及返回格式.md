@@ -243,6 +243,8 @@ http://localhost:8088/upms/role/add?role=test&roleZh=测试
 
 http://localhost:8088/upms/role/delete
 
+普通参数 rid
+
     "msg": "success",
     "code": 0,
     "data": 1
