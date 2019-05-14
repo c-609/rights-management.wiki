@@ -186,11 +186,26 @@ http://localhost:8088/upms/user/
                     "status": null
             
 
-增加用户 http://localhost:8088/upms/user/add?username=wodet&password=123&rids=5,6
+增加用户 http://localhost:8088/upms/user/add
+传送json数据 json（users） + 数组 roleIds
+
+参数
+
+username（必填，不可修改），password（必填），status（默认为0，正常）， roleIds[]（必填）
+
+status （状态：0：正常   100：删除 102：锁定）
+
+json 
+
+    "id": 150,
+    "username": "test222",
+    "status": 102
+
+返回结果
 
     "msg": "success",
     "code": 0,
-    "data": 2
+    "data": 1
 
 删除用户 http://localhost:8088/upms/user/delete?uid=31
 
