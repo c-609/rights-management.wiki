@@ -203,6 +203,8 @@ http://localhost:8088/upms/user/
 请求方式post
 
 传送json数据（模拟） { "id":59, "username":"www"}
+参数（至少传递两个参数）
+ 	id（必选）， username，password，status
 
     "msg": "success",
     "code": 0,
