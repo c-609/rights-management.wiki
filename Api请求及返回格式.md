@@ -202,9 +202,16 @@ http://localhost:8088/upms/user/
 
 请求方式post
 
-传送json数据（模拟） { "id":59, "username":"www"}
-参数（至少传递两个参数）
- 	id（必选）， username，password，status
+传送json数据 json（users） + 数组 roleIds
+参数
+ 	id（必填）， username（必填，不可修改），password，status（默认为0，正常）， roleIds[]（必填）
+json 
+    "id": 150,
+    "username": "test222",
+    "status": 102
+数组
+roleIds 8,18,38
+    
 
     "msg": "success",
     "code": 0,
