@@ -1,1 +1,1 @@
-Welcome to the rights-management wiki!
+解耦合说明
