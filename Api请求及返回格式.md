@@ -23,7 +23,7 @@ http://localhost:8088/login
     }
 
 ### ConfigController
-获取当前登录用户信息 http://localhost:8060/config/sysmenu
+获取当前登录用户信息 http://localhost:8060/config/sysmenu--重构，参照 UpmsMenuController-> /upms/menu
 
     "msg": "success",
     "code": 0,
@@ -333,7 +333,7 @@ http://localhost:8088/upms/role/deptAuthForRole
 
 ### UpmsMenuController 菜单管理
 
-http://localhost:8088/upms/menu/ # 废弃 使用一下url
+http://localhost:8088/upms/menu/ # 废弃 使用以下url
 
 http://localhost:8088/upms/menu
 
@@ -392,7 +392,7 @@ http://localhost:8088/upms/menu
         }
     ]
 
-http://localhost:8088/upms/menu/tree 返回树形菜单集合
+http://localhost:8088/upms/menu/tree 返回树形菜单集合 将废弃 ->使用 upms/menu（将会返回当前用户的树形菜单，而不是所有）
 
 http://localhost:8088/upms/menu/all 废弃
 
