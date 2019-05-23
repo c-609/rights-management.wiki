@@ -1,3 +1,5 @@
+将废弃所有带  /config 的请求api
+
 登录 post
 http://localhost:8088/login
 
