@@ -398,7 +398,7 @@ http://localhost:8088/upms/menu/all 废弃
 
 请求方式 get
 
-http://localhost:8088/upms/menu/getMenusByRid 根据角色id查询菜单
+http://localhost:8088/upms/menu/getMenusByRid 根据角色id查询菜单 -》API 改动，请求方式改为/tree/{rid},rid写入路径中
 
 必备参数 rid（角色id）
 
