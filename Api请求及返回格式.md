@@ -60,7 +60,7 @@ http://localhost:8088/login
 
 获取当前登录用户的具体信息
 
-http://localhost:8060/config/user
+http://localhost:8060/config/user --> 废弃 参照 UpmsUserController -- /upms/user/current
 
     "msg": "success",
     "code": 0,
@@ -130,6 +130,8 @@ http://localhost:8060/config/findDeptsByRoleid
 获取所有用户
 http://localhost:8088/upms/user/
 
+请求方式 get
+
     "msg": "success",
     "code": 0,
     "data": [
@@ -157,6 +159,32 @@ http://localhost:8088/upms/user/
             ],
         }
     ]
+
+获取当前登录用户
+
+http://localhost:8088/upms/user/current
+
+请求方式 get
+
+    "msg": "success",
+    "code": 0,
+    "data": {
+        "id": 3,
+        "username": "admin1",
+        "roles": [
+            {
+                "id": 1,
+                "name": "ROLE_admin",
+                "nameZh": "管理员"
+            },
+            {
+                "id": 5,
+                "name": "ROLE_superuser",
+                "nameZh": "高级用户"
+            }
+        ],
+        "menus": null
+    }
 
 根据部门id获取用户列表 http://localhost:8088/upms/user/getListByDeptId
 
@@ -400,7 +428,9 @@ http://localhost:8088/upms/menu/all 废弃
 
 请求方式 get
 
-http://localhost:8088/upms/menu/getMenusByRid 根据角色id查询菜单 -》API 改动，请求方式改为/tree/{rid},rid写入路径中
+http://localhost:8088/upms/menu/getMenusByRid 根据角色id查询菜单 -》API 改动，请求方式改为/tree/{rid},rid写入路径中,如下
+
+http://localhost:8088/upms/menu/{rid}
 
 必备参数 rid（角色id）
 
