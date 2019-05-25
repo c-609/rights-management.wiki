@@ -442,7 +442,7 @@ http://localhost:8088/upms/menu
         }
     ]
 
-http://localhost:8088/upms/menu/tree 返回树形菜单集合 将废弃 ->使用 upms/menu（将会返回当前用户的树形菜单，而不是所有）
+http://localhost:8088/upms/menu/tree 返回树形菜单集合 将废弃 ->使用 upms/menu,参照上一个请求（将会返回当前用户的树形菜单，而不是所有）
 
 http://localhost:8088/upms/menu/all 废弃
 
@@ -450,7 +450,7 @@ http://localhost:8088/upms/menu/all 废弃
 
 http://localhost:8088/upms/menu/getMenusByRid 根据角色id查询菜单 -》API 改动，请求方式改为/tree/{rid},rid写入路径中,如下
 
-http://localhost:8088/upms/menu/{rid}
+http://localhost:8088/upms/menu/tree/{rid}
 
 参数 路径参数 rid（角色id）
 
