@@ -104,7 +104,7 @@ http://localhost:8060/config/getDeptIdByRoles --> 废弃 参照UpmsRoleControlle
 
 根据角色id获取部门列表
 
-http://localhost:8060/config/findDeptsByRoleid
+http://localhost:8060/config/findDeptsByRoleid --> 废弃 参照UpmsDeptController -- 根据部门id获取角色列表
 
 请求方式 get
 
@@ -541,6 +541,28 @@ http://localhost:8088/upms/dept/tree
             ],
             "name": "部门一"
         }
+
+根据角色id获取部门列表
+
+http://localhost:8088/upms/dept/{roleId}
+
+请求方式 get
+
+参数 url参数  roleId
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 1,
+            "name": "所有",
+            "createTime": "2019-05-07 15-27-45",
+            "updateTime": "2019-05-07 15-27-45",
+            "parentId": 0,
+            "status": "0"
+        }
+    ]
+
 
 增加部门
 
