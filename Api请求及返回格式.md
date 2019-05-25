@@ -299,6 +299,26 @@ roleIds 8,18,38
     ]
 
 
+根据部门id获取角色列表
+
+ http://localhost:8088/upms/role/{deptId}
+
+请求方式 get
+
+参数：url参数  deptId
+
+
+    "msg": "success",
+    "code": 0,
+    "data": [
+        {
+            "id": 1,
+            "name": "ROLE_admin",
+            "nameZh": "管理员"
+        }
+    ]
+
+
 增加角色
 
 请求方式 post
@@ -432,7 +452,7 @@ http://localhost:8088/upms/menu/getMenusByRid 根据角色id查询菜单 -》API
 
 http://localhost:8088/upms/menu/{rid}
 
-必备参数 rid（角色id）
+参数 路径参数 rid（角色id）
 
     "msg": "success",
     "code": 0,
