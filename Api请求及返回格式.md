@@ -85,7 +85,7 @@ http://localhost:8060/config/user --> 废弃 参照 UpmsUserController -- /upms/
 
 根据部门id获取角色列表
 
-http://localhost:8060/config/getDeptIdByRoles
+http://localhost:8060/config/getDeptIdByRoles --> 废弃 参照UpmsRoleController -- 根据部门id获取角色列表
 
 请求方式 get
 
