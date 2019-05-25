@@ -25,7 +25,7 @@ http://localhost:8088/login
     }
 
 ### ConfigController
-获取当前登录用户信息 http://localhost:8060/config/sysmenu--重构，参照 UpmsMenuController-> /upms/menu
+获取当前登录用户信息 http://localhost:8060/config/sysmenu -- 重构，参照 UpmsMenuController-> /upms/menu
 
     "msg": "success",
     "code": 0,
