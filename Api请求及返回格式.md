@@ -473,7 +473,7 @@ http://localhost:8088/upms/menu/add 增加菜单
     "code": 0,
     "data": 1
 
-http://localhost:8088/upms/menu/delete 删除用户 
+http://localhost:8088/upms/menu/delete 删除菜单
 
 请求方式 post
 
