@@ -544,24 +544,23 @@ http://localhost:8088/upms/dept/tree
 
 根据角色id获取部门列表
 
-http://localhost:8088/upms/dept/{roleId}
+http://localhost:8088/upms/dept/list/{roleId}
 
 请求方式 get
 
 参数 url参数  roleId
 
+
     "msg": "success",
     "code": 0,
     "data": [
-        {
-            "id": 1,
-            "name": "所有",
-            "createTime": "2019-05-07 15-27-45",
-            "updateTime": "2019-05-07 15-27-45",
-            "parentId": 0,
-            "status": "0"
-        }
+        2,
+        5,
+        6,
+        3,
+        7
     ]
+
 
 
 增加部门
